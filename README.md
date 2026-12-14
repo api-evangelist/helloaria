@@ -1,4 +1,4 @@
-# Helloaria
+# Aria
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,167 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Helloaria is a company surfaced via the API Evangelist harvest backlog (source: secondary-market-caplight) and added to the network as a stub for full-pipeline profiling.
-- https://helloaria.eu
+Aria provides an API‑first embedded invoice financing infrastructure for B2B platforms. It enables platforms such as marketplaces, SaaS, ERPs and corporate treasury systems to pay suppliers instantly while buyers settle on their terms, with Aria assuming the credit risk. The service includes payment processing, risk scoring, invoice protection and optional fee structures.
+
+**Areas:** Embedded Financing · Invoice Financing · B2B Payments · API · Risk Scoring · Invoice Protection · Marketplace Infrastructure
+
+## Aria on APIs.io
+
+Everything profiled for Aria is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/helloaria/](https://apis.io/providers/helloaria/)** — or go straight to one of the APIs or properties below.
+
+### APIs (26)
+
+- [Aria Applications API](https://apis.io/apis/helloaria/helloaria-applications-api/) — The Applications API from Aria, for applications.
+- [Aria Assignment Notices API](https://apis.io/apis/helloaria/helloaria-assignment-notices-api/) — The Assignment Notices API from Aria, for assignment notices.
+- [Aria Companies API](https://apis.io/apis/helloaria/helloaria-companies-api/) — The Companies API from Aria, for companies.
+- [Aria Credit Limits API](https://apis.io/apis/helloaria/helloaria-credit-limits-api/) — The Credit Limits API from Aria, for credit limits.
+- [Aria Credit Memos API](https://apis.io/apis/helloaria/helloaria-credit-memos-api/) — The Credit Memos API from Aria, for credit memos.
+- [Aria Debtor contacts API](https://apis.io/apis/helloaria/helloaria-debtor-contacts-api/) — The Debtor contacts API from Aria, for debtor contacts.
+- [Aria Debtors API](https://apis.io/apis/helloaria/helloaria-debtors-api/) — The Debtors API from Aria, for debtors.
+- [Aria Download file API](https://apis.io/apis/helloaria/helloaria-download-file-api/) — The Download file API from Aria, for download file.
+- [Aria Invocations API](https://apis.io/apis/helloaria/helloaria-invocations-api/) — The Invocations API from Aria, for invocations.
+- [Aria Invoices API](https://apis.io/apis/helloaria/helloaria-invoices-api/) — The Invoices API from Aria, for invoices.
+- [Aria Loans API](https://apis.io/apis/helloaria/helloaria-loans-api/) — The Loans API from Aria, for loans.
+- [Aria Members API](https://apis.io/apis/helloaria/helloaria-members-api/) — The Members API from Aria, for members.
+- [Aria Misc API](https://apis.io/apis/helloaria/helloaria-misc-api/) — The Misc API from Aria, for misc.
+- [Aria Onboardings API](https://apis.io/apis/helloaria/helloaria-onboardings-api/) — The Onboardings API from Aria, for onboardings.
+- [Aria Payment Reconciliations API](https://apis.io/apis/helloaria/helloaria-payment-reconciliations-api/) — The Payment Reconciliations API from Aria, for payment reconciliations.
+- [Aria Proofs API](https://apis.io/apis/helloaria/helloaria-proofs-api/) — The Proofs API from Aria, for proofs.
+- [Aria Quotes API](https://apis.io/apis/helloaria/helloaria-quotes-api/) — The Quotes API from Aria, for quotes.
+- [Aria Receivables API](https://apis.io/apis/helloaria/helloaria-receivables-api/) — The Receivables API from Aria, for receivables.
+- [Aria Redirections API](https://apis.io/apis/helloaria/helloaria-redirections-api/) — The Redirections API from Aria, for redirections.
+- [Aria Repayment Methods API](https://apis.io/apis/helloaria/helloaria-repayment-methods-api/) — The Repayment Methods API from Aria, for repayment methods.
+- [Aria Repayments API](https://apis.io/apis/helloaria/helloaria-repayments-api/) — The Repayments API from Aria, for repayments.
+- [Aria Requirements API](https://apis.io/apis/helloaria/helloaria-requirements-api/) — The Requirements API from Aria, for requirements.
+- [Aria Subscriptions API](https://apis.io/apis/helloaria/helloaria-subscriptions-api/) — The Subscriptions API from Aria, for subscriptions.
+- [Aria Upload file API](https://apis.io/apis/helloaria/helloaria-upload-file-api/) — The Upload file API from Aria, for upload file.
+- [Aria User Limits API](https://apis.io/apis/helloaria/helloaria-user-limits-api/) — The User Limits API from Aria, for user limits.
+- [Aria Users API](https://apis.io/apis/helloaria/helloaria-users-api/) — The Users API from Aria, for users.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Helloaria Webhooks](https://apis.io/asyncapis/helloaria/helloaria-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Aria Agentic Access](https://apis.io/agentic-access/helloaria/helloaria-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreditLimit](https://apis.io/schemas/helloaria/helloaria-credit-limit/)
+- [CreditLimitLog](https://apis.io/schemas/helloaria/helloaria-credit-limit-log/)
+- [EligibleParty](https://apis.io/schemas/helloaria/helloaria-eligible-party/)
+- [InvoiceUpdatePayload](https://apis.io/schemas/helloaria/helloaria-invoice-update-payload/)
+- [LoanUpdatePayload](https://apis.io/schemas/helloaria/helloaria-loan-update-payload/)
+- [Onboarding](https://apis.io/schemas/helloaria/helloaria-onboarding/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Helloaria Context](https://apis.io/jsonld/helloaria/helloaria-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Aria API Rules](https://apis.io/rules/helloaria/helloaria-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Aria Authentication](https://apis.io/security/helloaria/helloaria-authentication/)
+- [Aria Domain Security](https://apis.io/security/helloaria/helloaria-domain-security/)
+- [Aria Trust Center](https://apis.io/security/helloaria/helloaria-trust-center/)
+- [Aria Vulnerability Disclosure](https://apis.io/security/helloaria/helloaria-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Aria Scopes](https://apis.io/scopes/helloaria/helloaria-scopes/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://helloaria.eu)
+- [Documentation](https://docs.helloaria.eu/docs)
+- [Getting started](https://docs.helloaria.eu/docs/getting-started)
+- [API reference](https://docs.helloaria.eu/reference)
+- [Blog](https://www.helloaria.eu/resources/category/blog/)
+- [Security](https://www.helloaria.eu/security/)
+- [Compliance](https://www.helloaria.eu/security/)
+- [Terms of service](https://www.helloaria.eu/terms-of-use/)
+- [Privacy policy](https://www.helloaria.eu/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 54.9** — strong · rubric 0.30.0 · scored 2026-12-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 58.8 |
+| Access clarity | 29.8 |
+
+**Agent readiness 47.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 41.1** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/helloaria/](https://apis.io/providers/helloaria/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Aria: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/helloaria/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
